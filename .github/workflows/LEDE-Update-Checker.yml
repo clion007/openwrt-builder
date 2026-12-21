@@ -64,7 +64,7 @@ jobs:
         event-type: OpenWrt From Lean Firemware Update
         
     - name: Delete workflow runs
-      uses: Mattraks/delete-workflow-runs@v2.1.0
+      uses: Mattraks/delete-workflow-runs@v2.1.1
       with:
         token: ${{ secrets.ACTIONS_TRIGGER_PAT }}
         retain_days: 0
